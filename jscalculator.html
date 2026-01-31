@@ -1,0 +1,34 @@
+<html>
+    <script>
+class Calculator{
+    constructor(num1,num2,operator){
+        this.num1=num1;
+        this.num2=num2;
+        this.operator=operator;
+    }
+    calculate(){
+        let result;
+        if(this.operator=='+'){
+            result=this.num1+this.num2;
+            document.write("Sum is:",result);
+        }
+        else if(this.operator=='-'){
+            result=this.num1-this.num2;
+            document.write("Difference is:",result)
+        }
+        else if(this.operator=='*'){
+            result=this.num1*this.num2;
+            document.write("Product is:",result)
+        }
+        else if(this.operator=='/'){
+            result=this.num1/this.num2;
+            document.write("Division is:",result)
+        }
+        else{
+        document.write("Invalid Operator");
+    }
+}}    
+    let calc=new Calculator(2,6,'+');
+    calc.calculate();
+     </script>
+</html>
